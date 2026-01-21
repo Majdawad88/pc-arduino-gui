@@ -1,4 +1,4 @@
-#git clone 
+#git clone https://github.com/Majdawad88/pc-arduino-gui.git
 
 import serial
 import tkinter as tk
@@ -9,7 +9,7 @@ from PIL import Image, ImageTk  # Required for handling PNG/JPG
 try:
     arduino = serial.Serial('COM16', 9600, timeout=0.1)
 except:
-    print("Could not connect to Arduino. Check COM port.")
+    print("Could not connect to Arduino. Check COM port.", flush=True)
 
 class ArduinoGUI:
     def __init__(self, root):
